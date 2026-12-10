@@ -1,0 +1,6 @@
+{
+  "name": "Closet Buddy",
+  "description": "Your playful smart closet that photographs clothes, auto-tags them with vision, and plans outfits for your occasion and live weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
